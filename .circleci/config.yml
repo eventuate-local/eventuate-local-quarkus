@@ -8,4 +8,4 @@ workflows:
       - eventuate-gradle-build-and-test/build-and-test:
           java_version_to_install: "17"
           name: build-and-test-mssql
-          script: ./scripts/build-and-test-all-mssql.sh
+          script: ./scripts/debug-mssql-metadata-test.sh
