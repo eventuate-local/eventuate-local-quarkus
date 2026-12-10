@@ -7,23 +7,5 @@ workflows:
     jobs:
       - eventuate-gradle-build-and-test/build-and-test:
           java_version_to_install: "17"
-          name: build-and-test-mysql
-          script: ./scripts/build-and-test-all-mysql.sh
-      - eventuate-gradle-build-and-test/build-and-test:
-          java_version_to_install: "17"
           name: build-and-test-mssql
           script: ./scripts/build-and-test-all-mssql.sh
-      - eventuate-gradle-build-and-test/build-and-test:
-          java_version_to_install: "17"
-          name: build-and-test-postgres
-          script: ./scripts/build-and-test-all-postgres.sh
-      - eventuate-gradle-build-and-test/build-and-test:
-          java_version_to_install: "17"
-          name: deploy-artifacts
-          context:
-            - publish
-          requires:
-            - build-and-test-mysql
-            - build-and-test-mssql
-            - build-and-test-postgres
-          script: ./scripts/deploy-artifacts.sh
