@@ -6,9 +6,9 @@ import io.eventuate.javaclient.commonimpl.events.AggregateEvents;
 import io.eventuate.javaclient.commonimpl.events.EventuateAggregateStoreEventsImpl;
 import io.eventuate.javaclient.commonimpl.events.SerializedEventDeserializer;
 
-import javax.enterprise.inject.Instance;
-import javax.inject.Named;
-import javax.inject.Singleton;
+import jakarta.enterprise.inject.Instance;
+import jakarta.inject.Named;
+import jakarta.inject.Singleton;
 
 @Singleton
 public class EventuateCommonEventsQuarkus {

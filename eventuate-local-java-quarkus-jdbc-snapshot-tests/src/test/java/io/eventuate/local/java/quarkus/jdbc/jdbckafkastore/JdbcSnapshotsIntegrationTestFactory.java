@@ -6,8 +6,8 @@ import io.eventuate.example.banking.domain.AccountSnapshotStrategy;
 import io.eventuate.sync.AggregateRepository;
 import io.eventuate.sync.EventuateAggregateStoreCrud;
 
-import javax.inject.Named;
-import javax.inject.Singleton;
+import jakarta.inject.Named;
+import jakarta.inject.Singleton;
 
 import static org.mockito.Mockito.spy;
 

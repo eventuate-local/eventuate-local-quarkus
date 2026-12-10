@@ -10,9 +10,9 @@ import io.eventuate.javaclient.commonimpl.common.schema.EventuateEventSchemaMana
 import io.eventuate.javaclient.commonimpl.crud.AggregateCrud;
 import io.eventuate.javaclient.commonimpl.crud.EventuateAggregateStoreCrudImpl;
 
-import javax.enterprise.inject.Instance;
-import javax.inject.Named;
-import javax.inject.Singleton;
+import jakarta.enterprise.inject.Instance;
+import jakarta.inject.Named;
+import jakarta.inject.Singleton;
 import java.util.stream.Collectors;
 
 @Singleton

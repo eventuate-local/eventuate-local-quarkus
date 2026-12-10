@@ -6,8 +6,8 @@ import io.eventuate.local.java.jdbckafkastore.AccountMetadataEventHandler;
 import io.eventuate.sync.AggregateRepository;
 import io.eventuate.sync.EventuateAggregateStoreCrud;
 
-import javax.inject.Named;
-import javax.inject.Singleton;
+import jakarta.inject.Named;
+import jakarta.inject.Singleton;
 
 @Singleton
 public class JdbcEventMetadataIntegrationSyncTestFactory {

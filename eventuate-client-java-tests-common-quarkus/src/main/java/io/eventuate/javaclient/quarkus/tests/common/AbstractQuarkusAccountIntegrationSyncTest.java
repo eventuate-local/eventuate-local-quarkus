@@ -3,9 +3,9 @@ package io.eventuate.javaclient.quarkus.tests.common;
 import io.eventuate.*;
 import io.eventuate.sync.EventuateAggregateStoreCrud;
 
-import javax.enterprise.inject.Instance;
-import javax.inject.Inject;
-import javax.inject.Named;
+import jakarta.enterprise.inject.Instance;
+import jakarta.inject.Inject;
+import jakarta.inject.Named;
 import java.util.List;
 import java.util.Optional;
 

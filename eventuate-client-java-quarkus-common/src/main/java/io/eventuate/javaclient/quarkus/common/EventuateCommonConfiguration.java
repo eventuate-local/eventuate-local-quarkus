@@ -5,9 +5,9 @@ import io.eventuate.EventuateAggregateStoreCrud;
 import io.eventuate.EventuateAggregateStoreEvents;
 import io.eventuate.javaclient.commonimpl.EventuateAggregateStoreImpl;
 
-import javax.enterprise.inject.Instance;
-import javax.inject.Named;
-import javax.inject.Singleton;
+import jakarta.enterprise.inject.Instance;
+import jakarta.inject.Named;
+import jakarta.inject.Singleton;
 
 @Singleton
 public class EventuateCommonConfiguration {

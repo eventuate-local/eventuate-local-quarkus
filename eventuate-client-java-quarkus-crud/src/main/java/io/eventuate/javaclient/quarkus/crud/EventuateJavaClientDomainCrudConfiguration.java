@@ -5,9 +5,9 @@ import io.eventuate.javaclient.domain.EventHandlerProcessor;
 import io.eventuate.javaclient.domain.EventHandlerProcessorEventHandlerContextReturningCompletableFuture;
 import io.eventuate.javaclient.domain.EventHandlerProcessorEventHandlerContextReturningVoid;
 
-import javax.enterprise.inject.Instance;
-import javax.inject.Named;
-import javax.inject.Singleton;
+import jakarta.enterprise.inject.Instance;
+import jakarta.inject.Named;
+import jakarta.inject.Singleton;
 
 @Singleton
 public class EventuateJavaClientDomainCrudConfiguration {

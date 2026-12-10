@@ -5,8 +5,8 @@ import io.eventuate.javaclient.commonimpl.common.schema.DefaultEventuateEventSch
 import io.eventuate.javaclient.commonimpl.common.schema.EventSchemaConfigurer;
 import io.eventuate.javaclient.commonimpl.common.schema.EventuateEventSchemaManager;
 
-import javax.enterprise.inject.Instance;
-import javax.inject.Singleton;
+import jakarta.enterprise.inject.Instance;
+import jakarta.inject.Singleton;
 
 @Singleton
 public class EventuateCommonCommonConfiguration {

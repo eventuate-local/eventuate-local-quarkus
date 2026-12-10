@@ -7,9 +7,9 @@ import io.eventuate.javaclient.domain.EventHandlerProcessorDispatchedEventReturn
 import io.eventuate.javaclient.domain.EventHandlerProcessorDispatchedEventReturningVoid;
 import io.eventuate.javaclient.eventdispatcher.EventDispatcherInitializer;
 
-import javax.enterprise.inject.Instance;
-import javax.inject.Named;
-import javax.inject.Singleton;
+import jakarta.enterprise.inject.Instance;
+import jakarta.inject.Named;
+import jakarta.inject.Singleton;
 import java.util.concurrent.Executors;
 import java.util.stream.Collectors;
 

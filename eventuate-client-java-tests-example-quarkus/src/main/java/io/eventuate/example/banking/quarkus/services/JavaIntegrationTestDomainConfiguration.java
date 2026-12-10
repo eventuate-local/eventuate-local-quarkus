@@ -10,9 +10,9 @@ import io.eventuate.example.banking.services.AccountService;
 import io.eventuate.example.banking.services.MoneyTransferCommandSideEventHandler;
 import io.eventuate.example.banking.services.counting.InvocationCounter;
 
-import javax.enterprise.inject.Instance;
-import javax.inject.Named;
-import javax.inject.Singleton;
+import jakarta.enterprise.inject.Instance;
+import jakarta.inject.Named;
+import jakarta.inject.Singleton;
 
 @Singleton
 public class JavaIntegrationTestDomainConfiguration {
