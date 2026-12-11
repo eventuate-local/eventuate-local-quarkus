@@ -8,7 +8,7 @@ plugins {
 
 
 dependencies {
-    testRuntimeOnly "org.junit.platform:junit-platform-launcher:1.14.0"
+    testRuntimeOnly "org.junit.platform:junit-platform-launcher"
     testImplementation project(":eventuate-local-java-quarkus-jdbc-tests-common")
     testImplementation "io.eventuate.common:eventuate-common-quarkus-jdbc:$eventuateCommonQuarkusVersion"
     testImplementation "io.eventuate.common:eventuate-common-quarkus-jdbc-test-configuration:$eventuateCommonQuarkusVersion"

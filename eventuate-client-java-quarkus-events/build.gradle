@@ -5,7 +5,7 @@ plugins {
 
 
 dependencies {
-    testRuntimeOnly "org.junit.platform:junit-platform-launcher:1.14.0"
+    testRuntimeOnly "org.junit.platform:junit-platform-launcher"
     api "io.eventuate.local.java:eventuate-client-java:$eventuateLocalVersion"
     api "io.eventuate.local.java:eventuate-client-java-event-handling:$eventuateLocalVersion"
     api "io.eventuate.local.java:eventuate-client-java-event-dispatching:$eventuateLocalVersion"
