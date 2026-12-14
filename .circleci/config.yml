@@ -8,14 +8,17 @@ workflows:
       - eventuate-gradle-build-and-test/build-and-test:
           java_version_to_install: "17"
           name: build-and-test-mysql
+          gradle_build_cache: true
           script: ./scripts/build-and-test-all-mysql.sh
       - eventuate-gradle-build-and-test/build-and-test:
           java_version_to_install: "17"
           name: build-and-test-mssql
+          gradle_build_cache: true
           script: ./scripts/build-and-test-all-mssql.sh
       - eventuate-gradle-build-and-test/build-and-test:
           java_version_to_install: "17"
           name: build-and-test-postgres
+          gradle_build_cache: true
           script: ./scripts/build-and-test-all-postgres.sh
       - eventuate-gradle-build-and-test/build-and-test:
           java_version_to_install: "17"

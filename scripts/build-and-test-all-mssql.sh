@@ -7,4 +7,4 @@ export EVENTUATEDATABASE=mssql
 export QUARKUS_PROFILE=mssql
 export QUARKUS_TEST_PROFILE=mssql
 
-./scripts/_build-and-test-all.sh
+./scripts/_build-and-test-all.sh mssql "$@"

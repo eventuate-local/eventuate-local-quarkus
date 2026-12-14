@@ -1,5 +1,3 @@
-import org.apache.tools.ant.filters.ReplaceTokens
-
 
 plugins {
     id "io.quarkus" version "${quarkusVersion}"
@@ -26,7 +24,3 @@ test {
     forkEvery 1
 }
 
-processTestResources {
-    outputs.upToDateWhen { false }
-    filter ReplaceTokens, tokens: ["EVENTUATEDATABASE": System.env.EVENTUATEDATABASE ?: "mysql"]
-}

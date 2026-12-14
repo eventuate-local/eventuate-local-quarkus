@@ -7,4 +7,4 @@ export EVENTUATEDATABASE=postgresql
 export QUARKUS_PROFILE=postgresql
 export QUARKUS_TEST_PROFILE=postgresql
 
-./scripts/_build-and-test-all.sh
+./scripts/_build-and-test-all.sh postgres "$@"
